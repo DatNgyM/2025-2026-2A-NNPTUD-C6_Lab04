@@ -1,0 +1,134 @@
+### ==================================
+### Category API Tests
+### REST Client for VS Code / Cursor
+### ==================================
+
+@baseUrl = http://localhost:3000/api/v1
+
+### ===== GET ALL CATEGORIES =====
+
+### 1. Get all categories
+GET {{baseUrl}}/categories
+
+### 2. Get categories filtered by name "Clothes"
+GET {{baseUrl}}/categories?name=Clothes
+
+### 3. Get categories filtered by name "Electronics"
+GET {{baseUrl}}/categories?name=Electronics
+
+
+### ===== GET CATEGORY BY ID =====
+
+### 4. Get category by ID (7)
+GET {{baseUrl}}/categories/7
+
+### 5. Get category by ID (8)
+GET {{baseUrl}}/categories/8
+
+### 6. Get category by ID (999) - Should return 404
+GET {{baseUrl}}/categories/999
+
+
+### ===== GET CATEGORY BY SLUG =====
+
+### 7. Get category by slug "clothes"
+GET {{baseUrl}}/categories/slug/clothes
+
+### 8. Get category by slug "electronics"
+GET {{baseUrl}}/categories/slug/electronics
+
+### 9. Get category by slug "furniture"
+GET {{baseUrl}}/categories/slug/furniture
+
+
+### ===== CREATE CATEGORY =====
+
+### 10. Create new category "Books"
+POST {{baseUrl}}/categories
+Content-Type: application/json
+
+{
+  "name": "Books",
+  "image": "https://i.imgur.com/books.jpg"
+}
+
+### 11. Create new category "Toys"
+POST {{baseUrl}}/categories
+Content-Type: application/json
+
+{
+  "name": "Toys",
+  "image": "https://i.imgur.com/toys.jpg"
+}
+
+### 12. Create category - Missing fields (should fail)
+POST {{baseUrl}}/categories
+Content-Type: application/json
+
+{
+  "name": "Test Category"
+}
+
+
+### ===== UPDATE CATEGORY =====
+
+### 13. Update category 7 (Clothes)
+PUT {{baseUrl}}/categories/7
+Content-Type: application/json
+
+{
+  "name": "Clothes & Fashion",
+  "image": "https://i.imgur.com/updated-clothes.jpg"
+}
+
+### 14. Update category 8 (Electronics) - Only name
+PUT {{baseUrl}}/categories/8
+Content-Type: application/json
+
+{
+  "name": "Electronics & Gadgets"
+}
+
+### 15. Update category 999 - Should return 404
+PUT {{baseUrl}}/categories/999
+Content-Type: application/json
+
+{
+  "name": "Test"
+}
+
+
+### ===== DELETE CATEGORY =====
+
+### 16. Delete category 18
+DELETE {{baseUrl}}/categories/18
+
+### 17. Delete category 16
+DELETE {{baseUrl}}/categories/16
+
+### 18. Delete category 999 - Should return 404
+DELETE {{baseUrl}}/categories/999
+
+
+### ===== GET PRODUCTS BY CATEGORY =====
+
+### 19. Get all products for category 7 (Clothes)
+GET {{baseUrl}}/categories/7/products
+
+### 20. Get all products for category 8 (Electronics)
+GET {{baseUrl}}/categories/8/products
+
+### 21. Get all products for category 9 (Furniture)
+GET {{baseUrl}}/categories/9/products
+
+### 22. Get all products for category 10 (Shoes)
+GET {{baseUrl}}/categories/10/products
+
+### 23. Get all products for category 11 (Miscellaneous)
+GET {{baseUrl}}/categories/11/products
+
+### 24. Get all products for category 17 (Anillos)
+GET {{baseUrl}}/categories/17/products
+
+### 25. Get products for non-existent category - Should return 404
+GET {{baseUrl}}/categories/999/products

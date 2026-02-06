@@ -1,0 +1,84 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "name": "T-Shirt Cotton",
+      "price": 25,
+      "description": "Comfortable cotton t-shirt",
+      "categoryId": 7,
+      "image": "https://i.imgur.com/QkIa5tT.jpeg"
+    },
+    {
+      "id": 2,
+      "name": "Jeans",
+      "price": 50,
+      "description": "Classic blue jeans",
+      "categoryId": 7,
+      "image": "https://i.imgur.com/QkIa5tT.jpeg"
+    },
+    {
+      "id": 3,
+      "name": "Laptop",
+      "price": 1200,
+      "description": "High-performance laptop",
+      "categoryId": 8,
+      "image": "https://i.imgur.com/ZANVnHE.jpeg"
+    },
+    {
+      "id": 4,
+      "name": "Smartphone",
+      "price": 800,
+      "description": "Latest smartphone model",
+      "categoryId": 8,
+      "image": "https://i.imgur.com/ZANVnHE.jpeg"
+    },
+    {
+      "id": 5,
+      "name": "Office Chair",
+      "price": 150,
+      "description": "Ergonomic office chair",
+      "categoryId": 9,
+      "image": "https://i.imgur.com/Qphac99.jpeg"
+    },
+    {
+      "id": 6,
+      "name": "Desk",
+      "price": 200,
+      "description": "Wooden desk",
+      "categoryId": 9,
+      "image": "https://i.imgur.com/Qphac99.jpeg"
+    },
+    {
+      "id": 7,
+      "name": "Running Shoes",
+      "price": 80,
+      "description": "Sport running shoes",
+      "categoryId": 10,
+      "image": "https://i.imgur.com/qNOjJje.jpeg"
+    },
+    {
+      "id": 8,
+      "name": "Sneakers",
+      "price": 60,
+      "description": "Casual sneakers",
+      "categoryId": 10,
+      "image": "https://i.imgur.com/qNOjJje.jpeg"
+    },
+    {
+      "id": 9,
+      "name": "Water Bottle",
+      "price": 15,
+      "description": "Stainless steel water bottle",
+      "categoryId": 11,
+      "image": "https://i.imgur.com/BG8J0Fj.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Gold Ring",
+      "price": 300,
+      "description": "18k gold ring",
+      "categoryId": 17,
+      "image": "https://firebasestorage.googleapis.com/v0/b/pruebasalejandro-597ed.firebasestorage.app/o/Anillos.jpg?alt=media&token=b7de8064-d4eb-4680-a4e2-ad917838c6c8"
+    }
+  ]
+}
